@@ -1,4 +1,4 @@
-package spooler;
+package _spooler;
 
 public class PrintSpooler {
 	private static PrintSpooler instance;
